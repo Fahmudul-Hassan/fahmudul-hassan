@@ -3,6 +3,7 @@ import About from "@/components/About";
 import Experience from "@/components/Experience";
 import Projects from "@/components/Projects";
 import TechStack from "@/components/TechStack";
+import DeveloperReactor from "@/components/DeveloperReactor";
 import Education from "@/components/Education";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
@@ -15,6 +16,7 @@ const Index = () => {
       <Experience />
       <Projects />
       <TechStack />
+      <DeveloperReactor />
       <Education />
       <Contact />
       <Footer />
